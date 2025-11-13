@@ -1,0 +1,11 @@
+[profile.default]
+src = 'src'
+out = 'out'
+libs = ['lib']
+remappings = [
+    # ---> LA LÍNEA MÁGICA, AHORA SÍ, CORRECTA <---
+    '@chainlink/=lib/chainlink-brownie-contracts/',
+    'forge-std/=lib/forge-std/src/',
+]
+ffi = true
+solc_version = "0.8.19"
