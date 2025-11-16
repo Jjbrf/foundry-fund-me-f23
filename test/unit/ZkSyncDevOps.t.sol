@@ -30,5 +30,11 @@ contract ZkSyncDevOps is Test, ZkSyncChainChecker, FoundryZkSyncChecker {
     // function testZkSyncFoundryFails() public onlyVanillaFoundry {
     //     bool exists = vm.keyExistsJson('{"hi": "true"}', ".hi");
     //     assert(exists);
-    // }
+    function testZkSyncFoundryFails() public onlyVanillaFoundry {
+        // Correct
+        // Correct
+        // Correcto
+        bool exists = vm.keyExistsJson('{"hi": "true"}', ".hi");
+        assert(exists);
+    }
 }
